@@ -25,6 +25,6 @@ resource "aws_db_instance" "reporting" { identifier = "orderflow-reporting"
   password = "example-only-password"
   db_subnet_group_name = aws_db_subnet_group.main.name
   publicly_accessible = true
-  storage_encrypted = false
+  storage_encrypted = true
   skip_final_snapshot = true
   deletion_protection = false }
